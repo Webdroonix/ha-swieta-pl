@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Polish holidays",
+        "description": "Adds a Polish holiday calendar, today/tomorrow day-off sensors, next public holiday and next long weekend."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured."
+    }
+  }
+}

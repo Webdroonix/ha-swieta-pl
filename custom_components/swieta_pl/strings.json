@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Polskie święta i dni wolne",
+        "description": "Doda kalendarz świąt, informację czy dziś/jutro jest wolne, najbliższe święto i najbliższy długi weekend."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Już dodane."
+    }
+  }
+}
