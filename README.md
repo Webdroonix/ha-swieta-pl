@@ -2,6 +2,10 @@
 
 # 🇵🇱 Polskie święta i dni wolne (Home Assistant)
 
+[![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz) [![Release](https://img.shields.io/github/v/release/Webdroonix/ha-swieta-pl)](https://github.com/Webdroonix/ha-swieta-pl/releases) [![Validate](https://github.com/Webdroonix/ha-swieta-pl/actions/workflows/validate.yml/badge.svg)](https://github.com/Webdroonix/ha-swieta-pl/actions/workflows/validate.yml) ![License](https://img.shields.io/github/license/Webdroonix/ha-swieta-pl)
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Webdroonix&repository=ha-swieta-pl&category=integration)
+
 Wszystkie polskie święta **bez internetu i bez API** – ustawowo wolne, ruchome (liczone od Wielkanocy) i obchody
 (Dzień Matki, Tłusty Czwartek, Andrzejki…). Do automatyzacji typu *„nie budź w święto”*, *„jutro wolne – nie włączaj budzika”*,
 *„za 3 dni długi weekend”*.
