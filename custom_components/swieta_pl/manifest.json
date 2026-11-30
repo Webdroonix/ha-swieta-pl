@@ -1,12 +1,14 @@
 {
   "domain": "swieta_pl",
   "name": "Polskie święta i dni wolne",
-  "codeowners": ["@Webdroonix"],
+  "codeowners": [
+    "@Webdroonix"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/Webdroonix/ha-swieta-pl",
-  "issue_tracker": "https://github.com/Webdroonix/ha-swieta-pl/issues",
   "integration_type": "service",
   "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Webdroonix/ha-swieta-pl/issues",
   "requirements": [],
   "single_config_entry": true,
   "version": "1.0.0"
